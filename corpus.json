@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/tacna/acts",
+ "path": "peru/tacna/acts",
+ "acts": 286,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Tacna",
+ "name": "Tacna",
+ "code": "PE-TAC",
+ "language": "es",
+ "coverage": "286 acts, 286 dated versions from 2009-05-01 to 2026-10-01; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-05-01",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Tacna.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
